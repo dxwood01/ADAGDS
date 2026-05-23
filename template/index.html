@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{APP_TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}" />
+  <meta name="author" content="{{AUTHOR}}" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="logo-emoji">{{LOGO_EMOJI}}</span>
+      <span class="brand-name">{{APP_NAME}}</span>
+    </div>
+    <ul class="nav-links" id="navLinks"></ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">ADAGDS Generated App</div>
+      <h1 class="hero-title">{{WELCOME_MESSAGE}}</h1>
+      <p class="hero-desc">{{DESCRIPTION}}</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="App.exploreFeatures()">Explore Features</button>
+        <button class="btn-secondary" onclick="App.showInfo()">About</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="emoji-center">{{LOGO_EMOJI}}</div>
+    </div>
+  </header>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <h2>Features</h2>
+      <p>Everything packed into <strong>{{APP_TITLE}}</strong></p>
+    </div>
+    <div class="features-grid" id="featuresGrid"></div>
+  </section>
+
+  <!-- Live Data Section (NEW) -->
+  <section class="live-data-section" id="live-data">
+    <div class="section-header">
+      <h2>Live Data</h2>
+      <p>Fetched in real-time from external API</p>
+    </div>
+    <div id="data-section">
+      <p class="loading-text">Loading...</p>
+    </div>
+  </section>
+
+  <!-- Info Section -->
+  <section class="info-section" id="info">
+    <div class="info-card">
+      <h3>Application Details</h3>
+      <table class="info-table">
+        <tr><td>App Name</td><td>{{APP_NAME}}</td></tr>
+        <tr><td>Author</td><td>{{AUTHOR}}</td></tr>
+        <tr><td>Theme</td><td><span class="color-chip" data-color="{{THEME_COLOR}}"></span> {{THEME_COLOR}}</td></tr>
+        <tr><td>Generator</td><td>ADAGDS v1.0</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>{{FOOTER_TEXT}} &nbsp;|&nbsp; Built with ADAGDS</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

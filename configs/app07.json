@@ -1,0 +1,56 @@
+{
+  "app_name": "FactBlast",
+  "title": "FactBlast — Random Facts",
+  "theme_color": "#0f766e",
+  "accent_color": "#2dd4bf",
+  "background_color": "#f0fdfa",
+  "text_color": "#134e4a",
+  "welcome_message": "Learn Something New Every Day",
+  "author": "Hamza",
+  "logo_emoji": "💡",
+  "primary_font": "sans-serif",
+  "footer_text": "© 2024 Hamza — FactBlast",
+  "description": "Random facts fetched live — science, animals, history and more.",
+  "features": [
+    "search",
+    "share",
+    "notifications",
+    "bookmark",
+    "darkMode"
+  ],
+  "nav_links": [
+    {
+      "label": "Facts",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Facts",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "fact",
+    "label": "Random Facts",
+    "urls": [
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact"
+    ]
+  }
+}

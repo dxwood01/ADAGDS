@@ -1,0 +1,61 @@
+{
+  "app_name": "DuaConnect",
+  "title": "DuaConnect — Prayers & Supplications",
+  "theme_color": "#15803d",
+  "accent_color": "#86efac",
+  "background_color": "#f0fdf4",
+  "text_color": "#14532d",
+  "welcome_message": "Connect With Allah Through Dua",
+  "author": "Maryam",
+  "logo_emoji": "🤲",
+  "primary_font": "Arial",
+  "footer_text": "© 2024 Maryam — DuaConnect",
+  "description": "Quran verses and duas for daily spiritual practice with Arabic and translation.",
+  "features": [
+    "bookmark",
+    "offline",
+    "multilang",
+    "darkMode",
+    "share"
+  ],
+  "nav_links": [
+    {
+      "label": "Duas",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Daily Verse",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "quran",
+    "label": "Al-Imran Ayah 1–20",
+    "urls": [
+      "https://api.alquran.cloud/v1/ayah/41/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/42/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/43/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/44/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/45/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/46/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/47/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/48/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/49/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/50/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/51/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/52/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/53/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/54/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/55/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/56/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/57/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/58/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/59/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/60/editions/quran-simple,en.asad"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "app_name": "TajweedPro",
+  "title": "TajweedPro — Quran with Tajweed",
+  "theme_color": "#065f46",
+  "accent_color": "#34d399",
+  "background_color": "#ecfdf5",
+  "text_color": "#022c22",
+  "welcome_message": "Perfect Your Quran Recitation",
+  "author": "Fatima",
+  "logo_emoji": "🕌",
+  "primary_font": "Arial",
+  "footer_text": "© 2024 Fatima — TajweedPro",
+  "description": "Quran reading app focused on proper Tajweed rules with color-coded text.",
+  "features": [
+    "offline",
+    "multilang",
+    "bookmark",
+    "darkMode",
+    "search"
+  ],
+  "nav_links": [
+    {
+      "label": "Recite",
+      "href": "#features"
+    },
+    {
+      "label": "Rules",
+      "href": "#info"
+    },
+    {
+      "label": "Verses",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "quran",
+    "label": "Al-Baqarah Ayah 21–40",
+    "urls": [
+      "https://api.alquran.cloud/v1/ayah/21/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/22/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/23/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/24/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/25/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/26/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/27/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/28/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/29/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/30/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/31/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/32/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/33/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/34/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/35/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/36/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/37/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/38/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/39/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/40/editions/quran-simple,en.asad"
+    ]
+  }
+}

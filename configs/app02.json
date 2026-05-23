@@ -1,0 +1,40 @@
+{
+  "app_name": "HadithDaily",
+  "title": "HadithDaily — Prophetic Wisdom",
+  "theme_color": "#92400e",
+  "accent_color": "#f59e0b",
+  "background_color": "#fffbeb",
+  "text_color": "#451a03",
+  "welcome_message": "Seek Knowledge — A Hadith a Day",
+  "author": "Usman",
+  "logo_emoji": "📜",
+  "primary_font": "Palatino Linotype",
+  "footer_text": "© 2024 Usman — HadithDaily",
+  "description": "Authentic Hadith from Sahih Bukhari and Muslim with English translation.",
+  "features": [
+    "search",
+    "bookmark",
+    "multilang",
+    "share",
+    "offline"
+  ],
+  "nav_links": [
+    {
+      "label": "Hadiths",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Data",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "hadith",
+    "label": "40 Hadith An-Nawawi — Complete Collection",
+    "url": "https://dua-data-api.vercel.app/api/fortyNawawi"
+  }
+}

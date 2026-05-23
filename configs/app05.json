@@ -1,0 +1,56 @@
+{
+  "app_name": "JokeMachine",
+  "title": "JokeMachine — Daily Laughs",
+  "theme_color": "#ea580c",
+  "accent_color": "#fb923c",
+  "background_color": "#fff7ed",
+  "text_color": "#431407",
+  "welcome_message": "A Joke a Day Keeps the Stress Away!",
+  "author": "Ali",
+  "logo_emoji": "😂",
+  "primary_font": "Comic Sans MS",
+  "footer_text": "© 2024 Ali — JokeMachine",
+  "description": "Fresh jokes pulled live from the Official Joke API — programming, general, and more.",
+  "features": [
+    "share",
+    "search",
+    "darkMode",
+    "notifications",
+    "bookmark"
+  ],
+  "nav_links": [
+    {
+      "label": "Jokes",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Jokes",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "joke",
+    "label": "Official Joke API — 15 Jokes",
+    "urls": [
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke",
+      "https://official-joke-api.appspot.com/random_joke"
+    ]
+  }
+}

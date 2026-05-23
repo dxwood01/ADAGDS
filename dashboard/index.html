@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADAGDS — Control Panel</title>
+  <link rel="stylesheet" href="/dashboard/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-icon">⚡</div>
+      <div>
+        <div class="brand-name">ADAGDS</div>
+        <div class="brand-sub">Distributed App Generator</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" data-tab="dashboard">
+        <span class="nav-icon">🖥️</span> Dashboard
+      </a>
+      <a href="#" class="nav-item" data-tab="configs">
+        <span class="nav-icon">📁</span> Config Files
+      </a>
+      <a href="#" class="nav-item" data-tab="apps">
+        <span class="nav-icon">🚀</span> Generated Apps
+      </a>
+      <a href="#" class="nav-item" data-tab="logs">
+        <span class="nav-icon">📜</span> Live Logs
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="status-dot" id="statusDot"></div>
+      <span id="statusText">Idle</span>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <h1 class="page-title" id="pageTitle">Dashboard</h1>
+        <span class="page-sub" id="pageSub">System overview & controls</span>
+      </div>
+      <div class="topbar-right">
+        <button class="btn-generate" id="generateBtn" onclick="Dashboard.generate()">
+          <span id="generateBtnIcon">▶</span>
+          <span id="generateBtnText">Generate Apps</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ─── Tab: Dashboard ─── -->
+    <section class="tab-content active" id="tab-dashboard">
+
+      <!-- Resource Cards -->
+      <div class="resource-grid" id="resourceGrid">
+        <div class="res-card" id="res-cpu">
+          <div class="res-label">CPU Cores</div>
+          <div class="res-value" id="cpu-val">—</div>
+          <div class="res-sub" id="cpu-pct">Loading…</div>
+        </div>
+        <div class="res-card" id="res-ram">
+          <div class="res-label">Free RAM</div>
+          <div class="res-value" id="ram-val">—</div>
+          <div class="res-sub" id="ram-total">Loading…</div>
+        </div>
+        <div class="res-card" id="res-configs">
+          <div class="res-label">Config Files</div>
+          <div class="res-value" id="cfg-val">—</div>
+          <div class="res-sub">Ready to generate</div>
+        </div>
+        <div class="res-card" id="res-apps">
+          <div class="res-label">Apps Built</div>
+          <div class="res-value" id="apps-val">—</div>
+          <div class="res-sub">Deployed</div>
+        </div>
+      </div>
+
+      <!-- Decision Engine preview -->
+      <div class="card decision-card">
+        <div class="card-header">
+          <span class="card-icon">🧠</span>
+          <h2>Adaptive Decision Engine</h2>
+          <button class="btn-sm" onclick="Dashboard.refreshResources()">↻ Refresh</button>
+        </div>
+        <div class="decision-body" id="decisionBody">
+          <div class="decision-item">
+            <span class="decision-key">CPU Available</span>
+            <span class="decision-val" id="d-cpu">—</span>
+          </div>
+          <div class="decision-item">
+            <span class="decision-key">Free RAM</span>
+            <span class="decision-val" id="d-ram">—</span>
+          </div>
+          <div class="decision-item">
+            <span class="decision-key">CPU Load</span>
+            <span class="decision-val" id="d-cpupct">—</span>
+          </div>
+          <div class="decision-item">
+            <span class="decision-key">GPU</span>
+            <span class="decision-val" id="d-gpu">—</span>
+          </div>
+          <div class="decision-item highlight">
+            <span class="decision-key">⚡ Predicted Workers</span>
+            <span class="decision-val" id="d-workers">—</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick log preview -->
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">📡</span>
+          <h2>Live Activity</h2>
+          <button class="btn-sm" onclick="Dashboard.switchTab('logs')">Full Logs →</button>
+        </div>
+        <div class="log-preview" id="logPreview"></div>
+      </div>
+
+    </section>
+
+    <!-- ─── Tab: Configs ─── -->
+    <section class="tab-content" id="tab-configs">
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">📤</span>
+          <h2>Upload JSON Configs</h2>
+        </div>
+        <div class="upload-zone" id="uploadZone">
+          <div class="upload-icon">📂</div>
+          <p>Drag & drop JSON files here, or click to browse</p>
+          <p class="upload-hint">Up to 20 JSON config files</p>
+          <input type="file" id="fileInput" multiple accept=".json" style="display:none" onchange="Dashboard.handleFileUpload(this.files)" />
+          <button class="btn-sm" onclick="document.getElementById('fileInput').click()">Browse Files</button>
+        </div>
+        <div id="uploadStatus" class="upload-status"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">📋</span>
+          <h2>Loaded Configs</h2>
+          <button class="btn-sm" onclick="Dashboard.loadConfigs()">↻ Refresh</button>
+        </div>
+        <div class="config-list" id="configList">
+          <div class="empty-state">Loading configs…</div>
+        </div>
+      </div>
+
+      <!-- ─── Quran Reader Generator card ─── -->
+      <div class="card" style="margin-top:1.5rem">
+        <div class="card-header">
+          <span class="card-icon">📖</span>
+          <h2>Quran Reader Generator</h2>
+        </div>
+        <div style="padding:.5rem 1.5rem 1rem;color:var(--text-muted);font-size:.875rem;line-height:1.7">
+          Upload the teacher's <strong>Quran JSON file</strong>. The system generates a
+          fully independent <strong>QuranReader</strong> app with all 6,236 ayahs —
+          Arabic text, Urdu translation, Tafseer, word meanings, search, and Surah/Parah navigation.
+        </div>
+        <div class="upload-zone" id="quranUploadZone" style="margin:0 1.5rem 1rem">
+          <div class="upload-icon">📗</div>
+          <p>Drop the Quran JSON file here, or click to browse</p>
+          <p class="upload-hint">Accepts the teacher's format with AyahTextMuhammadi, Translation, Tafseer fields</p>
+          <input type="file" id="quranFileInput" accept=".json" style="display:none"
+                 onchange="Dashboard.handleQuranUpload(this.files)">
+          <button class="btn-sm" onclick="document.getElementById('quranFileInput').click()">Browse JSON File</button>
+        </div>
+        <div id="quranUploadStatus" style="padding:0 1.5rem 1.2rem;font-size:.875rem;color:var(--accent)"></div>
+      </div>
+    </section>
+
+    <!-- ─── Tab: Apps ─── -->
+    <section class="tab-content" id="tab-apps">
+      <div class="apps-toolbar">
+        <button class="btn-sm" onclick="Dashboard.loadApps()">↻ Refresh</button>
+        <button class="btn-sm danger" onclick="Dashboard.clearOutput()">🗑 Clear Output</button>
+      </div>
+      <div class="apps-grid" id="appsGrid">
+        <div class="empty-state">No apps generated yet. Run the pipeline first.</div>
+      </div>
+    </section>
+
+    <!-- ─── Tab: Logs ─── -->
+    <section class="tab-content" id="tab-logs">
+      <div class="card log-card">
+        <div class="card-header">
+          <span class="card-icon">📜</span>
+          <h2>Build Logs</h2>
+          <div style="display:flex;gap:.5rem">
+            <label class="toggle-label">
+              <input type="checkbox" id="autoScroll" checked /> Auto-scroll
+            </label>
+            <button class="btn-sm danger" onclick="Dashboard.clearLogs()">Clear</button>
+          </div>
+        </div>
+        <div class="log-window" id="logWindow"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="/dashboard/dashboard.js"></script>
+</body>
+</html>

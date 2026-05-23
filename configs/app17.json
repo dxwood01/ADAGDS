@@ -1,0 +1,40 @@
+{
+  "app_name": "AfricaHub",
+  "title": "AfricaHub — African Nations",
+  "theme_color": "#713f12",
+  "accent_color": "#fbbf24",
+  "background_color": "#fffbeb",
+  "text_color": "#451a03",
+  "welcome_message": "Explore the Heart of Africa",
+  "author": "Kamau",
+  "logo_emoji": "🌍",
+  "primary_font": "sans-serif",
+  "footer_text": "© 2024 Kamau — AfricaHub",
+  "description": "Country data for African nations — demographics, capitals, and culture.",
+  "features": [
+    "search",
+    "analytics",
+    "multilang",
+    "share",
+    "export"
+  ],
+  "nav_links": [
+    {
+      "label": "Nations",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Data",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "country",
+    "label": "Nigeria — Country Profile",
+    "url": "https://restcountries.com/v3.1/name/nigeria"
+  }
+}

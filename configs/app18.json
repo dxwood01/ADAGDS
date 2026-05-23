@@ -1,0 +1,40 @@
+{
+  "app_name": "IslamicGuide",
+  "title": "IslamicGuide — Fiqh & Hadiths",
+  "theme_color": "#1e3a5f",
+  "accent_color": "#60a5fa",
+  "background_color": "#eff6ff",
+  "text_color": "#1e3a5f",
+  "welcome_message": "Guidance for Every Aspect of Life",
+  "author": "Abdullah",
+  "logo_emoji": "🕋",
+  "primary_font": "Times New Roman",
+  "footer_text": "© 2024 Abdullah — IslamicGuide",
+  "description": "Islamic guidance through authentic Hadith from Abu Dawud collection.",
+  "features": [
+    "search",
+    "bookmark",
+    "multilang",
+    "offline",
+    "share"
+  ],
+  "nav_links": [
+    {
+      "label": "Hadiths",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Daily Hadith",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "hadith",
+    "label": "40 Hadith An-Nawawi — Complete Collection",
+    "url": "https://dua-data-api.vercel.app/api/fortyNawawi"
+  }
+}

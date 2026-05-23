@@ -1,0 +1,61 @@
+{
+  "app_name": "QuranApp",
+  "title": "QuranApp — Daily Verses",
+  "theme_color": "#16a34a",
+  "accent_color": "#4ade80",
+  "background_color": "#f0fdf4",
+  "text_color": "#14532d",
+  "welcome_message": "Assalamu Alaikum — Read & Reflect",
+  "author": "Ahmed",
+  "logo_emoji": "📖",
+  "primary_font": "Georgia",
+  "footer_text": "© 2024 Ahmed — QuranApp",
+  "description": "A peaceful Quran reading companion with Arabic text and English translation.",
+  "features": [
+    "search",
+    "bookmark",
+    "offline",
+    "multilang",
+    "darkMode"
+  ],
+  "nav_links": [
+    {
+      "label": "Recite",
+      "href": "#features"
+    },
+    {
+      "label": "Tafsir",
+      "href": "#info"
+    },
+    {
+      "label": "Live Verses",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "quran",
+    "label": "Al-Fatiha + Al-Baqarah (Ayah 1–20)",
+    "urls": [
+      "https://api.alquran.cloud/v1/ayah/1/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/2/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/3/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/4/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/5/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/6/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/7/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/8/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/9/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/10/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/11/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/12/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/13/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/14/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/15/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/16/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/17/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/18/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/19/editions/quran-simple,en.asad",
+      "https://api.alquran.cloud/v1/ayah/20/editions/quran-simple,en.asad"
+    ]
+  }
+}

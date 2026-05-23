@@ -1,0 +1,40 @@
+{
+  "app_name": "UniSearch",
+  "title": "UniSearch — University Finder",
+  "theme_color": "#b91c1c",
+  "accent_color": "#f87171",
+  "background_color": "#fff5f5",
+  "text_color": "#7f1d1d",
+  "welcome_message": "Find Your Perfect University",
+  "author": "Zara",
+  "logo_emoji": "🎓",
+  "primary_font": "Verdana",
+  "footer_text": "© 2024 Zara — UniSearch",
+  "description": "Search universities worldwide by country — live data from University Domain API.",
+  "features": [
+    "search",
+    "analytics",
+    "share",
+    "bookmark",
+    "export"
+  ],
+  "nav_links": [
+    {
+      "label": "Search",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Unis",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "universities",
+    "label": "Pakistani Universities",
+    "url": "http://universities.hipolabs.com/search?country=Pakistan"
+  }
+}

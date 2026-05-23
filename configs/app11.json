@@ -1,0 +1,40 @@
+{
+  "app_name": "AsiaExplorer",
+  "title": "AsiaExplorer — Asian Nations",
+  "theme_color": "#c2410c",
+  "accent_color": "#fb923c",
+  "background_color": "#fff7ed",
+  "text_color": "#431407",
+  "welcome_message": "Discover the Diversity of Asia",
+  "author": "Raza",
+  "logo_emoji": "🌏",
+  "primary_font": "sans-serif",
+  "footer_text": "© 2024 Raza — AsiaExplorer",
+  "description": "Explore Asian nations — population, capitals, currencies and flags.",
+  "features": [
+    "search",
+    "analytics",
+    "multilang",
+    "share",
+    "export"
+  ],
+  "nav_links": [
+    {
+      "label": "Nations",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Data",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "country",
+    "label": "India — Country Profile",
+    "url": "https://restcountries.com/v3.1/name/india"
+  }
+}

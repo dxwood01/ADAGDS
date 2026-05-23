@@ -1,0 +1,40 @@
+{
+  "app_name": "SciReads",
+  "title": "SciReads — Science Book Explorer",
+  "theme_color": "#1e40af",
+  "accent_color": "#3b82f6",
+  "background_color": "#eff6ff",
+  "text_color": "#1e3a5f",
+  "welcome_message": "Explore the World of Science Books",
+  "author": "Nadia",
+  "logo_emoji": "🔬",
+  "primary_font": "Helvetica",
+  "footer_text": "© 2024 Nadia — SciReads",
+  "description": "Browse science and technology books from the Open Library catalog.",
+  "features": [
+    "search",
+    "bookmark",
+    "export",
+    "analytics",
+    "share"
+  ],
+  "nav_links": [
+    {
+      "label": "Browse",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Books",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "books",
+    "label": "Science & Technology Books",
+    "url": "https://openlibrary.org/search.json?subject=science+technology&limit=20&fields=title,author_name,first_publish_year,subject"
+  }
+}

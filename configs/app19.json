@@ -1,0 +1,40 @@
+{
+  "app_name": "HistoryReads",
+  "title": "HistoryReads — History Books",
+  "theme_color": "#78350f",
+  "accent_color": "#d97706",
+  "background_color": "#fffbeb",
+  "text_color": "#451a03",
+  "welcome_message": "Those Who Ignore History Are Doomed to Repeat It",
+  "author": "Asad",
+  "logo_emoji": "🏛️",
+  "primary_font": "Garamond",
+  "footer_text": "© 2024 Asad — HistoryReads",
+  "description": "Discover great history books from ancient civilizations to modern times.",
+  "features": [
+    "search",
+    "bookmark",
+    "export",
+    "share",
+    "darkMode"
+  ],
+  "nav_links": [
+    {
+      "label": "Browse",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Books",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "books",
+    "label": "History Books — Open Library",
+    "url": "https://openlibrary.org/search.json?subject=world+history&limit=20&fields=title,author_name,first_publish_year,subject"
+  }
+}

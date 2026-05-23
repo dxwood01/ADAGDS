@@ -1,0 +1,40 @@
+{
+  "app_name": "CampusMap",
+  "title": "CampusMap — US Universities",
+  "theme_color": "#7e22ce",
+  "accent_color": "#c084fc",
+  "background_color": "#faf5ff",
+  "text_color": "#3b0764",
+  "welcome_message": "Study Abroad — Find US Universities",
+  "author": "Sana",
+  "logo_emoji": "🏛️",
+  "primary_font": "Georgia",
+  "footer_text": "© 2024 Sana — CampusMap",
+  "description": "Comprehensive list of US universities with domains and web pages.",
+  "features": [
+    "search",
+    "analytics",
+    "bookmark",
+    "share",
+    "export"
+  ],
+  "nav_links": [
+    {
+      "label": "Search",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Unis",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "universities",
+    "label": "United States Universities",
+    "url": "http://universities.hipolabs.com/search?country=United+States&name=university+of"
+  }
+}

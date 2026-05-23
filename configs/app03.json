@@ -1,0 +1,40 @@
+{
+  "app_name": "BookShelf",
+  "title": "BookShelf — Open Library Explorer",
+  "theme_color": "#7c3aed",
+  "accent_color": "#a78bfa",
+  "background_color": "#faf5ff",
+  "text_color": "#3b0764",
+  "welcome_message": "Discover Millions of Books",
+  "author": "Sara",
+  "logo_emoji": "📚",
+  "primary_font": "Garamond",
+  "footer_text": "© 2024 Sara — BookShelf",
+  "description": "Explore the Open Library catalog — search books, authors, and subjects.",
+  "features": [
+    "search",
+    "bookmark",
+    "share",
+    "analytics",
+    "export"
+  ],
+  "nav_links": [
+    {
+      "label": "Browse",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Books",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "books",
+    "label": "Classic Literature — Open Library",
+    "url": "https://openlibrary.org/search.json?subject=classic+literature&limit=20&fields=title,author_name,first_publish_year,subject"
+  }
+}

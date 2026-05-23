@@ -1,0 +1,56 @@
+{
+  "app_name": "DevHumor",
+  "title": "DevHumor — Programmer Jokes",
+  "theme_color": "#4f46e5",
+  "accent_color": "#818cf8",
+  "background_color": "#eef2ff",
+  "text_color": "#1e1b4b",
+  "welcome_message": "Code, Debug, Laugh, Repeat",
+  "author": "Talha",
+  "logo_emoji": "👨‍💻",
+  "primary_font": "Courier New",
+  "footer_text": "© 2024 Talha — DevHumor",
+  "description": "Programming and tech jokes for developers who need a laugh break.",
+  "features": [
+    "share",
+    "darkMode",
+    "search",
+    "bookmark",
+    "notifications"
+  ],
+  "nav_links": [
+    {
+      "label": "Jokes",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Jokes",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "joke",
+    "label": "Programming Jokes",
+    "urls": [
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random",
+      "https://official-joke-api.appspot.com/jokes/programming/random"
+    ]
+  }
+}

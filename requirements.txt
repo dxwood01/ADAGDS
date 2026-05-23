@@ -1,0 +1,4 @@
+# Install with: pip install -r requirements.txt
+
+flask>=3.0.0       # Web server & REST API (master node)
+psutil>=5.9.0      # CPU, RAM, and system resource analysis

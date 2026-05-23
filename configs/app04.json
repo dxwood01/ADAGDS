@@ -1,0 +1,40 @@
+{
+  "app_name": "WorldAtlas",
+  "title": "WorldAtlas — Country Explorer",
+  "theme_color": "#0369a1",
+  "accent_color": "#38bdf8",
+  "background_color": "#f0f9ff",
+  "text_color": "#0c4a6e",
+  "welcome_message": "Explore Every Nation on Earth",
+  "author": "Bilal",
+  "logo_emoji": "🌍",
+  "primary_font": "Trebuchet MS",
+  "footer_text": "© 2024 Bilal — WorldAtlas",
+  "description": "Live country data including capitals, population, currency, and region.",
+  "features": [
+    "search",
+    "analytics",
+    "multilang",
+    "share",
+    "export"
+  ],
+  "nav_links": [
+    {
+      "label": "Countries",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Data",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "country",
+    "label": "Pakistan — Country Profile",
+    "url": "https://restcountries.com/v3.1/name/pakistan"
+  }
+}

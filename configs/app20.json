@@ -1,0 +1,40 @@
+{
+  "app_name": "UKCampus",
+  "title": "UKCampus — British Universities",
+  "theme_color": "#1e3a5f",
+  "accent_color": "#93c5fd",
+  "background_color": "#eff6ff",
+  "text_color": "#1e3a5f",
+  "welcome_message": "Study in the UK — World-Class Education",
+  "author": "Zainab",
+  "logo_emoji": "🎓",
+  "primary_font": "Georgia",
+  "footer_text": "© 2024 Zainab — UKCampus",
+  "description": "Find British universities — complete list with domains and websites.",
+  "features": [
+    "search",
+    "analytics",
+    "bookmark",
+    "share",
+    "export"
+  ],
+  "nav_links": [
+    {
+      "label": "Search",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Unis",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "universities",
+    "label": "United Kingdom Universities",
+    "url": "http://universities.hipolabs.com/search?country=United+Kingdom"
+  }
+}

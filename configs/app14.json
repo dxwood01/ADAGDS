@@ -1,0 +1,56 @@
+{
+  "app_name": "NumFacts",
+  "title": "NumFacts — Number Trivia",
+  "theme_color": "#0e7490",
+  "accent_color": "#22d3ee",
+  "background_color": "#ecfeff",
+  "text_color": "#164e63",
+  "welcome_message": "There Is a Story Behind Every Number",
+  "author": "Imran",
+  "logo_emoji": "🔢",
+  "primary_font": "Courier New",
+  "footer_text": "© 2024 Imran — NumFacts",
+  "description": "Fascinating facts about numbers — math, science, history and trivia.",
+  "features": [
+    "search",
+    "share",
+    "darkMode",
+    "bookmark",
+    "analytics"
+  ],
+  "nav_links": [
+    {
+      "label": "Numbers",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Facts",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "fact",
+    "label": "Number Trivia Facts",
+    "urls": [
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact",
+      "https://catfact.ninja/fact"
+    ]
+  }
+}

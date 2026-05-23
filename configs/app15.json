@@ -1,0 +1,40 @@
+{
+  "app_name": "PhiloReads",
+  "title": "PhiloReads — Philosophy Books",
+  "theme_color": "#44403c",
+  "accent_color": "#a8a29e",
+  "background_color": "#fafaf9",
+  "text_color": "#1c1917",
+  "welcome_message": "Think Deeply — Read Philosophy",
+  "author": "Hina",
+  "logo_emoji": "🧠",
+  "primary_font": "Palatino Linotype",
+  "footer_text": "© 2024 Hina — PhiloReads",
+  "description": "Explore great works of philosophy from Plato to modern thinkers.",
+  "features": [
+    "search",
+    "bookmark",
+    "export",
+    "share",
+    "darkMode"
+  ],
+  "nav_links": [
+    {
+      "label": "Browse",
+      "href": "#features"
+    },
+    {
+      "label": "About",
+      "href": "#info"
+    },
+    {
+      "label": "Live Books",
+      "href": "#live-data"
+    }
+  ],
+  "api_source": {
+    "type": "books",
+    "label": "Philosophy Books — Open Library",
+    "url": "https://openlibrary.org/search.json?subject=philosophy&limit=20&fields=title,author_name,first_publish_year,subject"
+  }
+}
